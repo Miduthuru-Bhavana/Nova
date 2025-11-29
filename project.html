@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Furni — About (v1.0.0)</title>
+  <link rel="stylesheet" href="style1.css">
+  <meta name="description" content="About Furni — a modern furniture catalog and store (v1.0.0)" />
+  <style>
+    :root{
+      --bg:#f6f7fb;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#2b6cb0;
+      --radius:12px;
+      --shadow: 0 6px 18px rgba(36,37,38,0.08);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%;}
+    body{
+      
+      margin:0;
+      background:linear-gradient(180deg,#f6f7fb 0%, #ffffff 100%);
+      color:#111827;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+    }
+    .container{
+      max-width:900px;
+      width:100%;
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      overflow:hidden;
+      display:grid;
+      grid-template-columns: 1fr 340px;
+      gap:0;
+    }
+ 
+    /* left column */
+    .main{
+      padding:36px;
+    }
+    header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+      margin-bottom:8px;
+    }
+    .logo {
+      width:56px;
+      height:56px;
+      border-radius:10px;
+      background:linear-gradient(135deg,var(--accent),#6fb3ff);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:700;
+      font-size:18px;
+      box-shadow:0 6px 12px rgba(43,108,176,0.15), inset 0 -6px 18px rgba(255,255,255,0.06);
+    }
+    h1{
+      margin:0;
+      font-size:20px;
+      letter-spacing:-0.2px;
+    }
+    p.lead{
+      margin:6px 0 20px 0;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:18px;
+    }
+    .feature{
+      background:linear-gradient(180deg, rgba(14,165,233,0.03), transparent);
+      border-radius:10px;
+      padding:14px;
+      border:1px solid rgba(15,23,42,0.03);
+    }
+    .feature h3{
+      margin:0 0 6px 0;
+      font-size:15px;
+    }
+    .feature p{ margin:0; color:var(--muted); font-size:13px; }
+
+    footer.note{
+      margin-top:24px;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    /* right column */
+    .side{
+      background:linear-gradient(180deg, #fbfdff, #ffffff);
+      padding:28px;
+      border-left:1px solid rgba(15,23,42,0.03);
+    }
+    .meta{
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+    }
+    .meta .row{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      font-size:14px;
+      color:var(--muted);
+    }
+    .badge{
+      background:rgba(43,108,176,0.08);
+      color:var(--accent);
+      padding:6px 10px;
+      border-radius:999px;
+      font-weight:600;
+      font-size:13px;
+      display:inline-block;
+    }
+    .small{
+      font-size:13px;
+      color:var(--muted);
+    }
+    .changelog{
+      margin-top:16px;
+      background:linear-gradient(180deg,#ffffff,#fbfcff);
+      border-radius:10px;
+      padding:12px;
+      border:1px solid rgba(15,23,42,0.03);
+      font-size:13px;
+      color:var(--muted);
+    }
+    .changelog ul{ margin:8px 0 0 18px; padding:0; }
+    .changelog li{ margin:6px 0; }
+
+    .btn{
+      display:inline-block;
+      margin-top:16px;
+      text-decoration:none;
+      padding:10px 14px;
+      background:var(--accent);
+      color:white;
+      border-radius:10px;
+      font-weight:600;
+      font-size:14px;
+      box-shadow:0 8px 20px rgba(43,108,176,0.12);
+    }
+
+    @media (max-width:880px){
+      .container{ grid-template-columns:1fr; }
+      .side{ border-left:none; border-top:1px solid rgba(15,23,42,0.03); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="document" aria-label="About Furni">
+    <main class="main">
+      <header>
+        <div class="logo" aria-hidden="true">F</div>
+        <div>
+          <h1>Furni <small style="color:var(--muted); font-weight:600; font-size:12px; margin-left:6px;">v1.0.0</small></h1>
+          <p class="lead">Beautifully crafted furniture catalog & showroom UI — tailored for modern stores and portfolios.</p>
+        </div>
+      </header>
+
+      <section class="description">
+        <p class="small">Furni is a lightweight, mobile-friendly front-end prototype for showcasing furniture collections, product details, and store information. It focuses on high-quality imagery, simple navigation, and an accessible layout so your products shine.</p>
+      </section>
+
+      <section style="margin-top:20px;">
+        <div class="grid">
+          <div class="feature">
+            <h3>Design-first</h3>
+            <p>Pixel-perfect layouts and reusable components for a consistent look across the app.</p>
+          </div>
+          <div class="feature">
+            <h3>Responsive</h3>
+            <p>Adaptable grid and typography for great experience on phones, tablets and desktops.</p>
+          </div>
+          <div class="feature">
+            <h3>Accessible</h3>
+            <p>Semantic markup and focus styles so everyone can browse products easily.</p>
+          </div>
+          <div class="feature">
+            <h3>Extensible</h3>
+            <p>Drop-in components that integrate with backend APIs and e-commerce platforms.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="note">
+        <strong>Author:</strong> Furni Team · <strong>License:</strong> MIT · <span class="small">Built on modern HTML & CSS (no frameworks required).</span>
+      </footer>
+    </main>
+
+    <aside class="side" aria-label="Project details">
+      <div class="meta">
+        <div class="row"><span>Version</span><span class="badge">1.0.0</span></div>
+        <div class="row"><span>Build</span><span class="small">stable</span></div>
+        <div class="row"><span>Released</span><span class="small">2025-11-01</span></div>
+        <div class="row"><span>Repository</span><a class="small" href="#" aria-label="Repository link">github.com/your-org/furni</a></div>
+      </div>
+
+      <div class="changelog" aria-live="polite">
+        <strong>Changelog</strong>
+        <ul>
+          <li><strong>v1.0.0</strong> — Initial stable release: product pages, gallery, and contact flow.</li>
+          <li><strong>v0.9.x</strong> — Beta previews and layout polish.</li>
+        </ul>
+      </div>
+
+      <a class="btn" href="#" role="button">View Demo</a>
+    </aside>
+  </div>
+</body>
+</html>
